@@ -1,0 +1,24 @@
+// Express server example to satisfy the requested routes
+// Run with: node pruebas.txt (rename to .js or run with ts-node if needed)
+
+const express = require('express');
+const app = express();
+const port = 3000;
+
+app.get('/', (req, res) => {
+	res.send('servidor activo');
+});
+
+app.get('/saludo', (req, res) => {
+	res.send('hola comunidad');
+});
+
+app.get('/mensaje/:nombre', (req, res) => {
+	const { nombre } = req.params;
+	res.send(`hola ${nombre}`);
+});
+
+app.listen(port, () => {
+	console.log(`Server running on http://localhost:${port}`);
+});
+

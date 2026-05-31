@@ -1,0 +1,3 @@
+La ruta POST /reporte permite enviar y guardar un nuevo reporte en el sistema con información proporcionada por el usuario.
+En una aplicación comunitaria, esta ruta serviría para que las personas informen problemas o necesidades de su comunidad y así facilitar su solución.
+Al recibir el reporte, el servidor valida los datos, guarda el registro en la base de datos y devuelve una confirmación al usuario.

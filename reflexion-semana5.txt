@@ -1,0 +1,8 @@
+
+Las APIs permiten que la información se comparta de forma estructurada y estandarizada entre diferentes plataformas y usuarios.
+Facilitan que comunidades registren reportes o alertas en sistemas comunes, evitando la desorganización de datos.
+Además, permiten integrar distintas aplicaciones, como páginas web o apps móviles, que consumen la misma información en tiempo real.
+Esto mejora la rapidez de respuesta ante situaciones importantes, como emergencias o problemáticas locales.
+También promueven la transparencia, ya que los datos pueden ser accesibles para distintos actores de la comunidad.
+Las APIs ayudan a automatizar procesos, reduciendo errores humanos en el manejo de información.
+Favorecen la colaboración entre organizaciones al compartir datos de manera segura y controlada.
